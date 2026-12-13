@@ -25,6 +25,9 @@ ByteStash is now on the Unraid App Store! Install it from [there](https://unraid
 ### PikaPods
 Also available on [PikaPods](https://www.pikapods.com/) for [1-click install](https://www.pikapods.com/pods?run=bytestash) from $1/month.
 
+### Weeny Cloud
+[Install ByteStash on a Weeny Cloud server](https://weeny.cloud/deploy/bytestash) for a private HTTPS URL and persistent SQLite storage.
+
 ### Docker
 ByteStash can also be hosted manually via the docker-compose file:
 ```yaml
