@@ -1,0 +1,48 @@
+{
+  "sharedSnippetView": {
+    "browsePublicSnippets": "Consulta els fragments públics",
+    "loadingSnippet": "S'està carregant el fragment...",
+    "snippetExpired": "Aquest fragment compartit ha caducat",
+    "snippetNotFound": "No s'ha trobat el fragment"
+  },
+  "shareMenu": {
+    "activeShareLinks": {
+      "buttons": {
+        "copy": "Copia l'enllaç",
+        "delete": "Suprimeix l'enllaç",
+        "requiresAuth": {
+          "false": "Incrusta el fragment",
+          "true": "Només es poden incrustar els fragments que no requereixen autenticació"
+        }
+      },
+      "date": {
+        "expired": "Caducat",
+        "neverExpires": "No caduca mai"
+      },
+      "noLinks": "No hi ha cap enllaç actiu",
+      "relativeExpiryTime": "Caduca d'aquí a {{date}}",
+      "requiresAuth": {
+        "false": "Accés públic",
+        "true": "Accés restringit: cal autenticar-se"
+      },
+      "title": "Enllaços actius"
+    },
+    "createButtonText": "Crea un enllaç per compartir",
+    "error": {
+      "created": "No s'ha pogut crear l'enllaç",
+      "deleted": "No s'ha pogut suprimir l'enllaç",
+      "invalidDuration": "El format de la durada no és vàlid. Fes servir formats com ara 1h, 2d o 30m.",
+      "load": "No s'han pogut carregar els enllaços",
+      "unknownExpiryTime": "No es coneix la data de caducitat"
+    },
+    "expiresIn": "Temps fins que caduqui (p. ex., 1h, 2d o 30m)",
+    "expiresInPlaceholder": "Mai",
+    "requiresAuth": "Requereix autenticació",
+    "subTitle": "Crea un enllaç per compartir",
+    "success": {
+      "created": "S'ha creat l'enllaç",
+      "deleted": "S'ha suprimit l'enllaç"
+    },
+    "title": "Comparteix el fragment"
+  }
+}

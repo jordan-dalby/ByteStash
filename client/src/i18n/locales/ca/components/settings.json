@@ -1,0 +1,99 @@
+{
+  "settingsModal": {
+    "block": {
+      "category": {
+        "expandCategories": {
+          "description": "Desplega automàticament els grups de categories",
+          "label": "Desplega les categories"
+        },
+        "showCategories": {
+          "description": "Mostra les etiquetes de categoria dels fragments",
+          "label": "Mostra les categories"
+        },
+        "title": "Categories"
+      },
+      "dataManagement": {
+        "export": {
+          "label": "Exporta els fragments"
+        },
+        "import": {
+          "errors": {
+            "failed": "No s'ha pogut importar «{{title}}»: {{error}}",
+            "occurred_one": "Hi ha hagut {{count, number}} error",
+            "occurred_many": "Hi ha hagut {{count, number}} errors",
+            "occurred_other": "Hi ha hagut {{count, number}} errors"
+          },
+          "label": "Importa fragments",
+          "progress": "S'estan important els fragments..."
+        },
+        "title": "Gestió de dades"
+      },
+      "locale": {
+        "title": "Idioma"
+      },
+      "search": {
+        "includeCodeInSearch": {
+          "description": "Cerca també dins del codi, no només als títols",
+          "label": "Inclou el codi a la cerca"
+        },
+        "title": "Cerca"
+      },
+      "theme": {
+        "title": "Tema"
+      },
+      "view": {
+        "compactView": {
+          "description": "Mostra els fragments en un format més compacte",
+          "label": "Vista compacta"
+        },
+        "previewLines": {
+          "description": "Mostra una previsualització del codi a la llista de fragments",
+          "label": "Mostra una previsualització del codi"
+        },
+        "showCodePreview": {
+          "description": "Nombre màxim de línies de la previsualització (1-20)",
+          "label": "Línies de previsualització"
+        },
+        "showLineNumbers": {
+          "description": "Mostra els números de línia als blocs de codi",
+          "label": "Mostra els números de línia"
+        },
+        "title": "Vista",
+        "wordWrap": {
+          "description": "Ajusta les línies llargues a l'amplada de la vista completa, sense desplaçament horitzontal",
+          "label": "Ajusta les línies a l'amplada de la vista"
+        }
+      }
+    },
+    "export": {
+      "error": {
+        "default": "No s'han pogut exportar els fragments",
+        "noSnippets": "No hi ha fragments per exportar"
+      },
+      "markdown": {
+        "error": {
+          "default": "No s'ha pogut exportar en format Markdown"
+        },
+        "success": {
+          "default": "S'ha exportat en format Markdown"
+        },
+        "warning": {
+          "default": "No hi ha fragments per exportar"
+        }
+      },
+      "success": {
+        "default": "S'han exportat {{total}} fragments"
+      }
+    },
+    "import": {
+      "error": {
+        "default": "No s'han pogut importar els fragments"
+      },
+      "hasFailed": "Fragments importats: {{succeeded}}. Errors: {{failed}}. Consulta la consola per veure'n els detalls.",
+      "successOnly_one": "S'ha importat {{succeeded}} fragment. Tanca la configuració per veure'l.",
+      "successOnly_many": "S'han importat {{succeeded}} fragments. Tanca la configuració per veure'ls.",
+      "successOnly_other": "S'han importat {{succeeded}} fragments. Tanca la configuració per veure'ls."
+    },
+    "title": "Configuració"
+  }
+}

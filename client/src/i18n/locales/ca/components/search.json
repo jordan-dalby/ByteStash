@@ -1,0 +1,30 @@
+{
+  "action": {
+    "clear": "Esborra la cerca",
+    "newSnippet": "Fragment nou",
+    "openSettings": "Obre la configuració",
+    "recycleBin": "Paperera",
+    "showAll": "Mostra-ho tot",
+    "showFavorites": "Mostra els preferits"
+  },
+  "categories": {
+    "addNew": "Afegeix-ne una",
+    "title": "Categories"
+  },
+  "defaultPlaceholder": "Cerca fragments... (Escriu # per veure totes les categories disponibles)",
+  "filter": {
+    "language": {
+      "all": "Tots els llenguatges"
+    }
+  },
+  "sort": {
+    "alphaAsc": "Ordre alfabètic de la A a la Z",
+    "alphaDesc": "Ordre alfabètic de la Z a la A",
+    "newestFirst": "Els més nous primer",
+    "oldestFirst": "Els més antics primer"
+  },
+  "view": {
+    "grid": "Vista de quadrícula",
+    "list": "Vista de llista"
+  }
+}

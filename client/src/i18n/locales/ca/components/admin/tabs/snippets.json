@@ -1,0 +1,58 @@
+{
+  "action": {
+    "delete": "Suprimeix el fragment",
+    "makePrivate": "Fes-lo privat",
+    "makePublic": "Fes-lo públic",
+    "scanForOffensiveContent": "Cerca contingut ofensiu",
+    "showAllSnippets": "Mostra tots els fragments",
+    "viewSnippet": "Mostra el fragment"
+  },
+  "columns": {
+    "labels": {
+      "actions": "Accions",
+      "fragments": "Fragments de codi",
+      "owner": "Propietari",
+      "title": "Títol",
+      "updated": "Última modificació",
+      "visibility": "Visibilitat"
+    }
+  },
+  "confirmationModal": {
+    "message": "Segur que vols suprimir definitivament aquest fragment? Aquesta acció no es pot desfer.",
+    "title": "Suprimeix el fragment"
+  },
+  "containsOffensiveWords": "Conté paraules ofensives: {{words}}",
+  "entityName_one": "fragment",
+  "entityName_many": "fragments",
+  "entityName_other": "fragments",
+  "error": {
+    "delete": {
+      "default": "No s'ha pogut suprimir el fragment"
+    },
+    "update": {
+      "default": "No s'ha pogut canviar la visibilitat del fragment"
+    }
+  },
+  "filters": {
+    "search": "Cerca fragments...",
+    "userId": "Identificador d'usuari",
+    "visibility": {
+      "all": "Tots els nivells de visibilitat",
+      "private": "Privat",
+      "public": "Públic"
+    }
+  },
+  "offensiveContentMessage": "Resultats amb contingut ofensiu: {{total}} ({{entityName}})",
+  "success": {
+    "delete": {
+      "default": "S'ha suprimit el fragment"
+    },
+    "update": {
+      "default": "S'ha canviat la visibilitat del fragment"
+    }
+  },
+  "table": {
+    "emptyMessage": "No s'han trobat fragments",
+    "loadingMessage": "S'estan carregant els fragments..."
+  }
+}

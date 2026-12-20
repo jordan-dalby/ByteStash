@@ -1,0 +1,11 @@
+{
+  "addToFavorites": "Afegeix als preferits",
+  "deleteSnippet": "Suprimeix el fragment",
+  "duplicateSnippet": "Duplica el fragment",
+  "editSnippet": "Edita el fragment",
+  "openInNewTab": "Obre en una pestanya nova",
+  "pinSnippet": "Fixa el fragment",
+  "removeFromFavorites": "Treu dels preferits",
+  "shareSnippet": "Comparteix el fragment",
+  "unpinSnippet": "Deixa de fixar el fragment"
+}

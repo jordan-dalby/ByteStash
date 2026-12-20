@@ -1,0 +1,15 @@
+{
+  "mermaid": {
+    "copyCode": "Copia el codi de Mermaid",
+    "downloadPNG": "Baixa en format PNG",
+    "downloadSVG": "Baixa en format SVG",
+    "exitFullscreen": "Surt de la pantalla completa",
+    "fullscreen": "Pantalla completa",
+    "renderError": "No s'ha pogut mostrar el diagrama de Mermaid:",
+    "renderErrorFallback": "No s'ha pogut mostrar el diagrama",
+    "resetView": "Restableix la vista",
+    "title": "Diagrama de Mermaid",
+    "zoomIn": "Augmenta el zoom",
+    "zoomOut": "Redueix el zoom"
+  }
+}

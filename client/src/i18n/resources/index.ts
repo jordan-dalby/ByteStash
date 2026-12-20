@@ -1,6 +1,7 @@
 import { resources as enResources } from './en';
 import { resources as ruResources } from './ru';
 import { resources as esResources } from './es';
+import { resources as caResources } from './ca';
 import { resources as jaResources } from './ja';
 import { resources as zhResources } from './zh';
 import { resources as itResources } from './it';
@@ -11,6 +12,7 @@ export const resources = {
   en: enResources,
   ru: ruResources,
   es: esResources,
+  ca: caResources,
   ja: jaResources,
   zh: zhResources,
   it: itResources,

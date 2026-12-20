@@ -1,0 +1,7 @@
+{
+  "changelogModal": {
+    "error": {
+      "default": "No s'ha pogut carregar el registre de canvis. Torna-ho a provar més tard."
+    }
+  }
+}

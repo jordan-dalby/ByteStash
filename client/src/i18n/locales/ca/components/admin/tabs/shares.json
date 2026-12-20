@@ -1,0 +1,50 @@
+{
+  "action": {
+    "copyShareLink": "Copia l'enllaç per compartir",
+    "delete": "Suprimeix l'enllaç",
+    "viewSnippet": "Mostra el fragment"
+  },
+  "columns": {
+    "labels": {
+      "actions": "Accions",
+      "auth": "Cal autenticar-se",
+      "created": "Data de creació",
+      "expires": "Caducitat",
+      "id": "Identificador de l'enllaç",
+      "owner": "Propietari",
+      "title": "Títol"
+    }
+  },
+  "confirmationModal": {
+    "message": "Segur que vols suprimir aquest enllaç? Qui el tingui ja no podrà accedir al fragment. Aquesta acció no es pot desfer.",
+    "title": "Suprimeix l'enllaç"
+  },
+  "entityName_one": "Enllaç",
+  "entityName_many": "Enllaços",
+  "entityName_other": "Enllaços",
+  "error": {
+    "delete": {
+      "default": "No s'ha pogut suprimir l'enllaç"
+    }
+  },
+  "filters": {
+    "authType": {
+      "all": "Tots els tipus d'accés",
+      "public": "Públic",
+      "requiresAuth": "Cal autenticar-se"
+    },
+    "userId": "Filtra per identificador d'usuari"
+  },
+  "success": {
+    "copied": {
+      "default": "S'ha copiat l'enllaç al porta-retalls"
+    },
+    "delete": {
+      "default": "S'ha suprimit l'enllaç"
+    }
+  },
+  "table": {
+    "emptyMessage": "No s'han trobat enllaços compartits",
+    "loadingMessage": "S'estan carregant els enllaços compartits..."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "defaultUpdateTime": "Data desconeguda",
+  "fullCodeView": {
+    "dateTimeAgo": "Fa {{dateTime}}",
+    "defaultDescription": "No hi ha cap descripció"
+  },
+  "snippetModal": {
+    "confirmationModal": {
+      "confirmLabel": {
+        "isRecycleView": {
+          "false": "Mou a la paperera",
+          "true": "Suprimeix definitivament"
+        }
+      },
+      "message": {
+        "isRecycleView": {
+          "false": "Segur que vols moure «{{title}}» a la paperera?",
+          "true": "Segur que vols suprimir definitivament «{{title}}»? Aquesta acció no es pot desfer."
+        }
+      },
+      "title": {
+        "isRecycleView": {
+          "false": "Mou a la paperera",
+          "true": "Confirma la supressió"
+        }
+      }
+    }
+  }
+}

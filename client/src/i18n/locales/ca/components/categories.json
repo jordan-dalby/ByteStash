@@ -1,0 +1,12 @@
+{
+  "categoryList": {
+    "moreCount": "{{moreCount}} més",
+    "noData": "No hi ha categories",
+    "showLess": "Mostra'n menys"
+  },
+  "categorySuggestions": {
+    "addNewLabel": "Afegeix-ne una",
+    "placeholder": "Escriu per cercar categories...",
+    "title": "Categories"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "action": {
+    "addSnippet": "Afegeix un fragment",
+    "cancel": "Cancel·la",
+    "changePassword": "Canvia la contrasenya",
+    "clear": "Esborra",
+    "clearAll": "Esborra-ho tot",
+    "close": "Tanca",
+    "confirm": "Confirma",
+    "createAccount": "Crea un compte",
+    "delete": "Suprimeix",
+    "edit": "Edita",
+    "hidePassword": "Amaga la contrasenya",
+    "load": "Carrega",
+    "maximize": "Maximitza",
+    "minimize": "Minimitza",
+    "restore": "Restaura",
+    "save": "Desa",
+    "saving": "S'està desant...",
+    "showPassword": "Mostra la contrasenya",
+    "signIn": "Inicia la sessió"
+  },
+  "confirmPassword": "Confirma la contrasenya",
+  "loading": "S'està carregant...",
+  "locale": {
+    "ca": "Català",
+    "de": "Alemany",
+    "en": "Anglès",
+    "es": "Castellà",
+    "id": "Indonesi",
+    "it": "Italià",
+    "ja": "Japonès",
+    "ru": "Rus",
+    "zh": "Xinès"
+  },
+  "no": "no",
+  "or": "o",
+  "pagination": {
+    "next": "Següent",
+    "pageOf": "Pàgina {{currentPage}} de {{totalPages}}",
+    "previous": "Anterior",
+    "total": "{{total}} en total",
+    "useSnippetPagination": {
+      "error": {
+        "failedSnippetsLoad": "No s'han pogut carregar els fragments",
+        "sessionExpired": "La sessió ha caducat. Torna a iniciar-la."
+      }
+    }
+  },
+  "password": "Contrasenya",
+  "showing": "Es mostra",
+  "theme": {
+    "dark": "Fosc",
+    "light": "Clar",
+    "system": "Del sistema"
+  },
+  "username": "Nom d'usuari"
+}

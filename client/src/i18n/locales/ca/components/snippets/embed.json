@@ -1,0 +1,26 @@
+{
+  "embedCopyButton": {
+    "title": "Copia al porta-retalls"
+  },
+  "embedModal": {
+    "form": {
+      "embedCode": "Codi d'incrustació",
+      "fragmentToShow": {
+        "all": "Tots els fragments",
+        "label": "Fragment que es mostrarà (opcional)"
+      },
+      "showDescription": "Mostra la descripció",
+      "showFileHeaders": "Mostra les capçaleres dels fitxers",
+      "showPoweredBy": "Mostra «Amb tecnologia de ByteStash»",
+      "showTitle": "Mostra el títol",
+      "theme": "Tema"
+    },
+    "subTitle": "Personalitza la incrustació",
+    "title": "Incrusta el fragment"
+  },
+  "embedView": {
+    "error": {
+      "default": "No s'ha pogut carregar el fragment"
+    }
+  }
+}
