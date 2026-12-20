@@ -1,0 +1,37 @@
+{
+  "confirmationModalDelete": {
+    "confirmLabel": {
+      "isRecycleView": {
+        "false": "Mou a la paperera",
+        "true": "Suprimeix definitivament"
+      }
+    },
+    "message": {
+      "isRecycleView": {
+        "false": "Segur que vols moure «{{title}}» a la paperera?",
+        "true": "Segur que vols suprimir definitivament «{{title}}»? Aquesta acció no es pot desfer."
+      }
+    },
+    "title": {
+      "isRecycleView": {
+        "false": "Mou a la paperera",
+        "true": "Confirma la supressió"
+      }
+    }
+  },
+  "confirmationModalRestore": {
+    "message": "Segur que vols restaurar «{{title}}»?",
+    "title": "Confirma la restauració"
+  },
+  "date": {
+    "ago": "Fa {{date}}",
+    "expiringSoon": "Caduca aviat",
+    "left": "Temps restant: {{date}}"
+  },
+  "defaultDescription": "No hi ha cap descripció",
+  "defaultUpdateTime": "Data desconeguda",
+  "favorite": "Preferit",
+  "pinned": "Fixat",
+  "public": "Públic",
+  "shared": "Compartit"
+}

@@ -1,0 +1,12 @@
+{
+  "adminTable": {
+    "defaultEmptyMessage": "No s'han trobat dades",
+    "defaultLoadingMessage": "S'està carregant..."
+  },
+  "filterInput": {
+    "defaultPlaceholder": "Cerca..."
+  },
+  "filterSelect": {
+    "defaultPlaceholder": "Selecciona..."
+  }
+}

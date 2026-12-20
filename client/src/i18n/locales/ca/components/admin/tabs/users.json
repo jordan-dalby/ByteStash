@@ -1,0 +1,84 @@
+{
+  "action": {
+    "activate": "Activa l'usuari",
+    "adminSelf": "No pots canviar els teus permisos d'administració",
+    "deactivate": "Desactiva l'usuari",
+    "delete": "Suprimeix l'usuari",
+    "grantAdmin": "Concedeix permisos d'administració",
+    "revokeAdmin": "Retira els permisos d'administració"
+  },
+  "adminModal": {
+    "grant": {
+      "message": "Vols concedir permisos d'administració a {{username}}? Amb aquests permisos podrà llegir tots els fragments, també els privats, i gestionar tots els usuaris.",
+      "title": "Concedeix permisos d'administració"
+    },
+    "revoke": {
+      "message": "Vols retirar els permisos d'administració a {{username}}?",
+      "title": "Retira els permisos d'administració"
+    }
+  },
+  "badge": {
+    "admin": "Administrador"
+  },
+  "columns": {
+    "labels": {
+      "actions": "Accions",
+      "apiKeysCount": "Claus d'API",
+      "authType": "Tipus d'autenticació",
+      "created": "Data de creació",
+      "email": "Adreça electrònica",
+      "lastLogin": "Última entrada",
+      "snippetsCount": "Fragments",
+      "status": "Estat",
+      "username": "Nom d'usuari"
+    }
+  },
+  "confirmationModal": {
+    "message": "Segur que vols suprimir aquest usuari? Se'n suprimiran definitivament tots els fragments, les claus d'API i els enllaços compartits. Aquesta acció no es pot desfer.",
+    "title": "Suprimeix l'usuari"
+  },
+  "entityName_one": "usuari",
+  "entityName_many": "usuaris",
+  "entityName_other": "usuaris",
+  "error": {
+    "delete": {
+      "default": "No s'ha pogut suprimir l'usuari"
+    },
+    "update": {
+      "default": "No s'ha pogut actualitzar l'estat de l'usuari"
+    }
+  },
+  "filters": {
+    "authType": {
+      "all": "Tots els tipus d'autenticació",
+      "internal": "Interna",
+      "oidc": "OIDC"
+    },
+    "search": "Cerca d'usuaris...",
+    "status": {
+      "active": "Actius",
+      "all": "Tots els estats",
+      "inactive": "Inactius"
+    }
+  },
+  "status": {
+    "active": "Actiu",
+    "inactive": "Inactiu"
+  },
+  "success": {
+    "admin": {
+      "granted": "S'han concedit els permisos d'administració",
+      "revoked": "S'han retirat els permisos d'administració"
+    },
+    "delete": {
+      "default": "S'ha suprimit l'usuari"
+    },
+    "update": {
+      "default": "S'ha actualitzat l'estat de l'usuari"
+    }
+  },
+  "table": {
+    "emptyMessage": "No s'han trobat usuaris",
+    "loadingMessage": "S'estan carregant els usuaris..."
+  }
+}

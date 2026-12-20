@@ -23,6 +23,7 @@
   "confirmPassword": "Confirm Password",
   "loading": "Loading...",
   "locale": {
+    "ca": "Català",
     "de": "Deutsch",
     "en": "English",
     "es": "Spanish",

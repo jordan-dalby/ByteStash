@@ -7,6 +7,7 @@ export default defineConfig({
     Locale.en,
     Locale.ru,
     Locale.es,
+    Locale.ca,
     Locale.ja,
     Locale.zh,
     Locale.it,

@@ -1,0 +1,34 @@
+{
+  "apiKeyDeletedSuccessfully": "S'ha suprimit la clau d'API",
+  "columns": {
+    "labels": {
+      "actions": "Accions",
+      "created": "Data de creació",
+      "lastUsed": "Últim ús",
+      "name": "Nom",
+      "owner": "Propietari",
+      "status": "Estat"
+    }
+  },
+  "confirmationModal": {
+    "message": "Segur que vols suprimir aquesta clau d'API? El propietari ja no la podrà fer servir per accedir a l'API. Aquesta acció no es pot desfer.",
+    "title": "Suprimeix la clau d'API"
+  },
+  "entityName_one": "clau d'API",
+  "entityName_many": "claus d'API",
+  "entityName_other": "claus d'API",
+  "error": {
+    "default": "No s'ha pogut suprimir la clau d'API"
+  },
+  "filters": {
+    "userId": "Filtra per identificador d'usuari"
+  },
+  "status": {
+    "active": "Activa",
+    "inactive": "Inactiva"
+  },
+  "table": {
+    "emptyMessage": "No s'han trobat claus d'API",
+    "loadingMessage": "S'estan carregant les claus d'API..."
+  }
+}

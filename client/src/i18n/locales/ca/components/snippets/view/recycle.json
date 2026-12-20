@@ -1,0 +1,37 @@
+{
+  "recycleSnippetContentArea": {
+    "error": {
+      "deleteSnippet": "No s'ha pogut suprimir el fragment",
+      "loadSnippets": "No s'han pogut carregar els fragments",
+      "restoreSnippet": "No s'ha pogut restaurar el fragment",
+      "sessionExpired": "La sessió ha caducat. Torna a iniciar-la."
+    },
+    "filter": {
+      "byCategories": "Filtrat per categories"
+    },
+    "loadingSnippets": "S'estan carregant els fragments...",
+    "success": {
+      "deleteSnippet": "S'ha suprimit el fragment",
+      "restoreSnippet": "S'ha restaurat el fragment"
+    }
+  },
+  "recycleSnippetStorage": {
+    "backToSnippets": "Torna als fragments",
+    "confirmationModal": {
+      "message": "Segur que vols suprimir definitivament tots els fragments de la paperera? Aquesta acció no es pot desfer.",
+      "title": "Confirma la supressió"
+    },
+    "description": "Els fragments de la paperera se suprimeixen definitivament al cap de 30 dies",
+    "error": {
+      "clear": "No s'ha pogut buidar la paperera",
+      "sessionExpired": "La sessió ha caducat. Torna a iniciar-la."
+    },
+    "info": {
+      "noSnippets": "No hi ha fragments a la paperera"
+    },
+    "recycleBin": "Paperera",
+    "success": {
+      "clear": "S'ha buidat la paperera"
+    }
+  }
+}

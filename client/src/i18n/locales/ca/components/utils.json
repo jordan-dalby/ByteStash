@@ -1,0 +1,9 @@
+{
+  "config": {
+    "caution": "Precaució",
+    "important": "Important",
+    "note": "Nota",
+    "tip": "Consell",
+    "warning": "Avís"
+  }
+}

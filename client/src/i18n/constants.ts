@@ -4,6 +4,7 @@ export const LOCALE_ISO_CODES: Record<Locale, string> = {
   [Locale.en]: 'en-US',
   [Locale.ru]: 'ru-RU',
   [Locale.es]: 'es-ES',
+  [Locale.ca]: 'ca-ES',
   [Locale.ja]: 'ja-JP',
   [Locale.zh]: 'zh-CN',
   [Locale.it]: 'it-IT',

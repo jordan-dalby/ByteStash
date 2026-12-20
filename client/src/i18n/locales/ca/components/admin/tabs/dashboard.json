@@ -1,0 +1,31 @@
+{
+  "card": {
+    "apiKeys": {
+      "title": "Claus d'API"
+    },
+    "shares": {
+      "title": "Enllaços compartits"
+    },
+    "snippets": {
+      "apiKeys": {
+        "active": "Actives"
+      },
+      "shares": {
+        "total": "Total"
+      },
+      "title": "Fragments",
+      "viewType": {
+        "private": "Privats",
+        "public": "Públics"
+      }
+    },
+    "users": {
+      "authType": {
+        "internal": "Interna",
+        "oidc": "OIDC"
+      },
+      "title": "Usuaris"
+    }
+  },
+  "loadingMessage": "S'estan carregant les estadístiques..."
+}

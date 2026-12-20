@@ -1,0 +1,56 @@
+{
+  "authAwareSnippetView": {
+    "error": {
+      "snippetLoad": "No s'ha pogut carregar el fragment",
+      "snippetRequireAuth": "Cal autenticar-se per veure aquest fragment"
+    }
+  },
+  "baseSnippetStorage": {
+    "error": {
+      "sessionExpired": "La sessió ha caducat. Torna a iniciar-la.",
+      "snippetCreated": "No s'ha pogut crear el fragment",
+      "snippetUpdated": "No s'ha pogut actualitzar el fragment"
+    },
+    "success": {
+      "displayAll": "Es mostren tots els fragments",
+      "displayFavorites": "Es mostren els fragments preferits",
+      "snippetCreated": "S'ha creat el fragment",
+      "snippetUpdated": "S'ha actualitzat el fragment"
+    }
+  },
+  "browsePublicSnippets": "Consulta els fragments públics",
+  "filter": {
+    "filteredByCategories": "Filtrat per categories"
+  },
+  "loadingSnippets": "S'estan carregant els fragments...",
+  "signIn": "Inicia la sessió",
+  "sippetNotFound": "No s'ha trobat el fragment",
+  "snippetContentArea": {
+    "error": {
+      "duplicateSnippet": "No s'ha pogut duplicar el fragment",
+      "loadSnippets": "No s'han pogut carregar els fragments",
+      "moveSnippetToRecycleBin": "No s'ha pogut moure el fragment a la paperera. Torna-ho a provar.",
+      "sessionExpired": "La sessió ha caducat. Torna a iniciar-la.",
+      "updateFavoriteStatusAdded": "No s'ha pogut afegir el fragment als preferits. Torna-ho a provar.",
+      "updateFavoriteStatusDeleted": "No s'ha pogut treure el fragment dels preferits. Torna-ho a provar.",
+      "updatePinStatusAdded": "No s'ha pogut fixar el fragment. Torna-ho a provar.",
+      "updatePinStatusDeleted": "No s'ha pogut deixar de fixar el fragment. Torna-ho a provar."
+    },
+    "success": {
+      "duplicateSnippet": "S'ha duplicat el fragment",
+      "moveSnippetToRecycleBin": "S'ha mogut el fragment a la paperera",
+      "updateFavoriteStatusAdded": "S'ha afegit el fragment als preferits",
+      "updateFavoriteStatusDeleted": "S'ha tret el fragment dels preferits",
+      "updatePinStatusAdded": "S'ha fixat el fragment",
+      "updatePinStatusDeleted": "El fragment ja no està fixat"
+    }
+  },
+  "storageHeader": {
+    "private": "Veus els teus fragments privats. Només tu els pots veure i modificar.",
+    "public": "Veus els fragments compartits públicament. Tothom els pot veure, però no es poden editar."
+  },
+  "viewSwitch": {
+    "private": "Privats",
+    "public": "Públics"
+  }
+}

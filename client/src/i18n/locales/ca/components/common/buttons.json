@@ -1,0 +1,74 @@
+{
+  "copyButton": {
+    "title": "Copia al porta-retalls"
+  },
+  "downloadArchiveButton": {
+    "error": {
+      "failedDownload": "No s'ha pogut baixar l'arxiu"
+    },
+    "fileLabel_one": "{{count, number}} fitxer",
+    "fileLabel_many": "{{count, number}} fitxers",
+    "fileLabel_other": "{{count, number}} fitxers",
+    "label": "Baixa-ho tot",
+    "success": {
+      "downloadedAll": "S'han baixat tots els fragments de codi"
+    },
+    "title": "Baixa tots els fitxers en un arxiu ZIP"
+  },
+  "downloadButton": {
+    "error": {
+      "failedDownload": "No s'ha pogut baixar el fitxer"
+    },
+    "success": {
+      "downloaded": "S'ha baixat «{{fileName}}»"
+    },
+    "title": "Baixa {{fileName}}",
+    "warning": {
+      "nothing": "No hi ha res per baixar"
+    }
+  },
+  "exportButton": {
+    "title": "Exporta com a imatge",
+    "tooltip": "Exporta"
+  },
+  "exportModal": {
+    "copyClipboard": "Copia",
+    "downloadPng": "Baixa el PNG",
+    "downloadSvg": "Baixa l'SVG",
+    "errorCopy": "No s'ha pogut copiar la imatge",
+    "errorGenerate": "No s'ha pogut generar la imatge",
+    "shareLinkedIn": "Comparteix a LinkedIn",
+    "shareTwitter": "Comparteix a X",
+    "successCopy": "S'ha copiat la imatge al porta-retalls",
+    "title": "Exporta el codi"
+  },
+  "fileUploadButton": {
+    "error": {
+      "unknown": "Error desconegut"
+    },
+    "info": {
+      "duplicateDetected": "S'ha detectat un fitxer duplicat",
+      "duplicatesDetected_one": "S'ha detectat {{count, number}} fitxer duplicat",
+      "duplicatesDetected_many": "S'han detectat {{count, number}} fitxers duplicats",
+      "duplicatesDetected_other": "S'han detectat {{count, number}} fitxers duplicats"
+    },
+    "label": "Puja fitxers de codi",
+    "loadFromUrl": {
+      "contentMaxSizeError": "El contingut ha d'ocupar menys de {{max}}",
+      "invalidUrl": "Introdueix un URL vàlid",
+      "label": "Carrega des d'un URL",
+      "title": "Carrega codi des d'un URL (p. ex., un enllaç al fitxer en brut de GitHub)"
+    },
+    "success": {
+      "filesUploaded_one": "S'ha pujat {{count, number}} fitxer",
+      "filesUploaded_many": "S'han pujat {{count, number}} fitxers",
+      "filesUploaded_other": "S'han pujat {{count, number}} fitxers",
+      "fileUploaded": "S'ha pujat «{{fileName}}»",
+      "someFilesUploaded": "S'han pujat {{successCount}} fitxers de {{total}}"
+    },
+    "title": "Puja fitxers de codi per crear fragments automàticament"
+  },
+  "rawButton": {
+    "title": "Obre el fitxer en brut"
+  }
+}

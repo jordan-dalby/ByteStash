@@ -1,0 +1,18 @@
+{
+  "publicSnippetContentArea": {
+    "error": {
+      "addSnippetToCollection": "No s'ha pogut afegir el fragment a la teva col·lecció",
+      "failedLoadSnippets": "No s'han pogut carregar els fragments públics"
+    },
+    "filter": {
+      "byCategories": "Filtrat per categories"
+    },
+    "info": {
+      "requireAuth": "Inicia la sessió per afegir aquest fragment a la teva col·lecció"
+    },
+    "loadingSnippets": "S'estan carregant els fragments...",
+    "success": {
+      "addSnippetToCollection": "S'ha afegit el fragment a la teva col·lecció"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "snippetViewModal": {
+    "error": {
+      "failedLoad": "No s'ha pogut carregar el fragment"
+    },
+    "title": "S'està carregant el fragment..."
+  }
+}

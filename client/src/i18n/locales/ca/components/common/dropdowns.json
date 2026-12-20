@@ -1,0 +1,6 @@
+{
+  "baseDropdown": {
+    "addNewLabel": "Afegeix un valor",
+    "defaultPlaceholder": "Selecciona o escriu un valor"
+  }
+}

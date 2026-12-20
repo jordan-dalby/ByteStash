@@ -1,0 +1,57 @@
+{
+  "editSnippetModal": {
+    "addSnippet": "Afegeix un fragment",
+    "editSnippet": "Edita el fragment",
+    "error": {
+      "savingFailed": "Hi ha hagut un error en desar el fragment. Torna-ho a provar."
+    },
+    "form": {
+      "categories": {
+        "counter": "{{categories}}/{{max}} categories",
+        "label": "Categories (màxim {{max}})",
+        "placeholder": "Escriu una categoria i prem Retorn o una coma"
+      },
+      "codeFragments": {
+        "add": "Afegeix un fragment de codi",
+        "label": "Fragments de codi ({{fragments}})"
+      },
+      "description": {
+        "label": "Descripció",
+        "placeholder": "Escriu una descripció breu del fragment"
+      },
+      "isPublic": {
+        "description": "Tothom pot veure els fragments públics sense autenticar-se",
+        "label": "Fes públic el fragment"
+      },
+      "title": {
+        "counter": "{{characters}}/{{max}} caràcters",
+        "label": "Títol",
+        "placeholder": "Escriu el títol del fragment (màxim {{max}} caràcters)"
+      }
+    },
+    "fragmentRequired": "Cal afegir almenys un fragment de codi",
+    "mustHaveFileNames": "Tots els fragments de codi han de tenir un nom de fitxer",
+    "unsavedChanges": "Tens canvis sense desar. Segur que vols tancar?"
+  },
+  "fragmentEditor": {
+    "action": {
+      "collapse": "Plega",
+      "delete": "Suprimeix",
+      "expand": "Desplega"
+    },
+    "form": {
+      "fileName": {
+        "placeholder": "Nom del fitxer"
+      },
+      "language": {
+        "placeholder": "Selecciona el llenguatge",
+        "sections": {
+          "other": "Altres",
+          "used": "Utilitzats"
+        }
+      }
+    },
+    "moveDown": "Mou avall",
+    "moveUp": "Mou amunt"
+  }
+}
