@@ -19,7 +19,8 @@ WORKDIR /app
 # Copy server source and dependencies
 WORKDIR /app
 COPY server/package.json ./
-RUN apk add --no-cache --virtual .build-deps python3 make g++ gcc && \
+RUN apk upgrade --no-cache && \
+      apk add --no-cache --virtual .build-deps python3 make g++ gcc && \
       npm install --omit=dev && \
       apk del .build-deps && \
       rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx
