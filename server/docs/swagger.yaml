@@ -238,6 +238,8 @@ paths:
                         type: string
         '400':
           description: Validation error
+        '403':
+          description: Registration is not allowed, or accounts are disabled
   /api/auth/config:
     get:
       summary: Get authentication configuration
@@ -692,6 +694,8 @@ paths:
           description: Name is required
         '401':
           description: Authentication required
+        '403':
+          description: API keys cannot be created while accounts are disabled
         '500':
           description: Failed to create API key
   /api/keys/{id}:

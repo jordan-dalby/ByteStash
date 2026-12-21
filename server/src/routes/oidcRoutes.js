@@ -1,7 +1,7 @@
 import express from 'express';
 import { OIDCConfig, STATE_TTL_MS } from '../oidc/oidcConfig.js';
 import userRepository from '../repositories/userRepository.js';
-import { JWT_SECRET, TOKEN_EXPIRY, ALLOW_NEW_ACCOUNTS, getIdTokenFromRequest, setAuthCookie, clearAuthCookie, setOidcStateCookie, takeOidcStateCookie } from '../middleware/auth.js';
+import { JWT_SECRET, TOKEN_EXPIRY, ALLOW_NEW_ACCOUNTS, DISABLE_ACCOUNTS, getIdTokenFromRequest, setAuthCookie, clearAuthCookie, setOidcStateCookie, takeOidcStateCookie } from '../middleware/auth.js';
 import jwt from 'jsonwebtoken';
 import Logger from '../logger.js';
 import snippetRepository from '../repositories/snippetRepository.js';
@@ -131,7 +131,7 @@ router.get('/callback', async (req, res) => {
       oidc.config.serverMetadata().issuer
     );
 
-    if (hasUsers && !existingUser && !ALLOW_NEW_ACCOUNTS) {
+    if (!existingUser && (DISABLE_ACCOUNTS || (hasUsers && !ALLOW_NEW_ACCOUNTS))) {
       Logger.error('OIDC registration blocked: New accounts not allowed');
       return redirectToLogin(res, 'registration_disabled');
     }

@@ -1,5 +1,6 @@
 import express from 'express';
 import { createApiKey, getApiKeys, deleteApiKey } from '../repositories/apiKeyRepository.js';
+import { DISABLE_ACCOUNTS } from '../middleware/auth.js';
 import Logger from '../logger.js';
 
 const router = express.Router();
@@ -18,6 +19,10 @@ router.get('/', async (req, res) => {
 // Create a new API key
 router.post('/', async (req, res) => {
   try {
+    if (DISABLE_ACCOUNTS) {
+      return res.status(403).json({ error: 'API keys cannot be created while accounts are disabled' });
+    }
+
     const { name } = req.body;
     
     if (!name) {
