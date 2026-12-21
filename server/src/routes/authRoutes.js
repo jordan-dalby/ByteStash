@@ -16,7 +16,7 @@ router.get('/config', async (req, res) => {
     
     res.json({ 
       authRequired: true,
-      allowNewAccounts: !hasUsers || (ALLOW_NEW_ACCOUNTS && !DISABLE_ACCOUNTS),
+      allowNewAccounts: !DISABLE_ACCOUNTS && (!hasUsers || ALLOW_NEW_ACCOUNTS),
       hasUsers,
       disableAccounts: DISABLE_ACCOUNTS,
       disableInternalAccounts: DISABLE_INTERNAL_ACCOUNTS,
@@ -30,6 +30,10 @@ router.get('/config', async (req, res) => {
 
 router.post('/register', async (req, res) => {
   try {
+    if (DISABLE_ACCOUNTS) {
+      return res.status(403).json({ error: 'Accounts are disabled' });
+    }
+
     if (DISABLE_INTERNAL_ACCOUNTS) {
       return res.status(403).json({ error: 'Internal account registration is disabled' });
     }

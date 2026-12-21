@@ -120,6 +120,10 @@ async function getUserFromToken(token) {
     return null;
   }
 
+  if (payload.id === 0 && !DISABLE_ACCOUNTS) {
+    return null;
+  }
+
   const user = await userRepository.findById(payload.id);
   if (!user || user.is_active === 0 || user.is_active === false) {
     return null;

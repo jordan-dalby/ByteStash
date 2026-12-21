@@ -1,6 +1,7 @@
 import { getDb } from '../config/database.js';
 import crypto from 'crypto';
 import Logger from '../logger.js';
+import { DISABLE_ACCOUNTS } from '../middleware/auth.js';
 
 function generateApiKey() {
   return crypto.randomBytes(32).toString('hex');
@@ -69,12 +70,13 @@ export async function deleteApiKey(userId, keyId) {
 
 export async function validateApiKey(key) {
   const db = getDb();
+  const excludeAnonymous = DISABLE_ACCOUNTS ? '' : 'AND ak.user_id != 0';
   try {
     const apiKey = await db.get(`
       SELECT ak.id, ak.user_id
       FROM api_keys ak
       JOIN users u ON ak.user_id = u.id
-      WHERE ak.key = ? AND ak.is_active = 1 AND COALESCE(u.is_active, 1) = 1
+      WHERE ak.key = ? AND ak.is_active = 1 AND COALESCE(u.is_active, 1) = 1 ${excludeAnonymous}
     `, [key]);
 
     if (apiKey) {

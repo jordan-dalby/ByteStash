@@ -83,6 +83,12 @@ node src/scripts/admin.js revoke <username>  # remove admin access
 
 If you don't need open sign-ups, set `ALLOW_NEW_ACCOUNTS` to `false` once your accounts exist.
 
+> **Switching from `DISABLE_ACCOUNTS: "true"` to accounts?** Keep `ALLOW_NEW_ACCOUNTS` set to `true`
+> until you have created your own account. Anonymous sessions and API keys stop working once accounts
+> are enabled. Older versions also let visitors register accounts while accounts
+> were disabled, so check **Admin > Users** for any you don't recognise. Share links created before the
+> switch keep working; review them under **Admin > Shares**.
+
 > **Upgrading from an older version?** The `ADMIN_USERNAMES` environment variable has been removed
 > and is ignored, so accounts listed in it are no longer admins. Run the `grant` command above for each
 > account that should be an admin, then delete `ADMIN_USERNAMES` from your configuration. If your
