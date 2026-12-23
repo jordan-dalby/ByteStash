@@ -23,7 +23,9 @@
     "react-router-dom": "^7.18.4",
     "react-syntax-highlighter": "^16.1.1",
     "react-zoom-pan-pinch": "^3.7.0",
+    "rehype-slug": "^6.0.0",
     "remark-gfm": "^4.0.1",
+    "unist-util-visit": "^5.2.0",
     "vite-plugin-monaco-editor": "^1.1.0"
   },
   "devDependencies": {
