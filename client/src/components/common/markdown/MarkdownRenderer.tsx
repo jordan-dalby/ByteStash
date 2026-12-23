@@ -17,7 +17,7 @@ function scopeHeadingLinks(prefix: string) {
         const headings = new Set<string>();
         visit(tree, 'element', node => {
             const id = node.properties.id;
-            if (/^h[1-6]$/.test(node.tagName) && typeof id === 'string' && id) {
+            if (/^h[1-6]$/.test(node.tagName) && typeof id === 'string' && id && id !== 'footnote-label') {
                 headings.add(id);
                 headings.add(encodeURIComponent(id));
                 node.properties.id = prefix + id;
