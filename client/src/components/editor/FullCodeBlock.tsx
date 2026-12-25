@@ -20,6 +20,7 @@ export interface FullCodeBlockProps {
   isPublicView?: boolean;
   snippetId?: string;
   fragmentId?: string;
+  shareId?: string;
 }
 
 export const FullCodeBlock: React.FC<FullCodeBlockProps> = ({
@@ -29,6 +30,7 @@ export const FullCodeBlock: React.FC<FullCodeBlockProps> = ({
   isPublicView,
   snippetId,
   fragmentId,
+  shareId,
 }) => {
   const { theme } = useTheme();
   const [effectiveTheme, setEffectiveTheme] = useState<"light" | "dark">(
@@ -162,6 +164,7 @@ export const FullCodeBlock: React.FC<FullCodeBlockProps> = ({
                 isPublicView={isPublicView}
                 snippetId={snippetId}
                 fragmentId={fragmentId}
+                shareId={shareId}
               />
             )}
         </div>

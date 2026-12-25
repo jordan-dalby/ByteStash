@@ -56,3 +56,40 @@ def test_snippet_roundtrip(auth_token):
                      verify=False, timeout=10)
     assert r.status_code == 200, f"snippet read failed: {r.status_code} {r.text[:300]}"
     assert "OR 1=1" in r.json()["fragments"][0]["code"]
+
+
+def test_shared_private_snippet_raw(auth_token):
+    """The raw view of a private snippet opens through its share link, and only there.
+    A share that requires login refuses an anonymous reader."""
+    auth = {**HOST, "bytestashauth": f"bearer {auth_token}"}
+    code = "echo 'shared from a private snippet'"
+
+    r = requests.post(f"{BASE}/api/snippets", headers=auth, verify=False, timeout=10, json={
+        "title": "ci-test-shared-raw",
+        "description": "",
+        "is_public": 0,
+        "categories": [],
+        "fragments": [{"file_name": "hello.sh", "code": code, "language": "bash", "position": 0}],
+    })
+    assert r.status_code in (200, 201), f"snippet create failed: {r.status_code} {r.text[:300]}"
+    snippet_id = r.json()["id"]
+    fragment_id = r.json()["fragments"][0]["id"]
+
+    share_ids = {}
+    for requires_auth in (False, True):
+        r = requests.post(f"{BASE}/api/share", headers=auth, verify=False, timeout=10,
+                          json={"snippetId": snippet_id, "requiresAuth": requires_auth})
+        assert r.status_code == 201, f"share create failed: {r.status_code} {r.text[:300]}"
+        share_ids[requires_auth] = r.json()["id"]
+
+    def get_raw(path, headers=HOST):
+        return requests.get(f"{BASE}{path}/{fragment_id}/raw", headers=headers,
+                            verify=False, timeout=10)
+
+    r = get_raw(f"/api/share/{share_ids[False]}")
+    assert r.status_code == 200, f"shared raw read failed: {r.status_code} {r.text[:300]}"
+    assert r.text == code
+
+    assert get_raw(f"/api/public/snippets/{snippet_id}").status_code == 404
+    assert get_raw(f"/api/share/{share_ids[True]}").status_code == 401
+    assert get_raw(f"/api/share/{share_ids[True]}", auth).text == code

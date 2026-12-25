@@ -23,6 +23,7 @@ interface FullCodeViewProps {
   className?: string;
   isModal?: boolean;
   isPublicView?: boolean;
+  shareId?: string;
 }
 
 export const FullCodeView: React.FC<FullCodeViewProps> = ({
@@ -33,6 +34,7 @@ export const FullCodeView: React.FC<FullCodeViewProps> = ({
   className = "",
   isModal = false,
   isPublicView = false,
+  shareId,
 }) => {
   const { t: translate } = useTranslation('components/snippets/view/all');
 
@@ -165,6 +167,7 @@ export const FullCodeView: React.FC<FullCodeViewProps> = ({
                 isPublicView={isPublicView}
                 snippetId={snippet.id}
                 fragmentId={fragment.id}
+                shareId={shareId}
               />
             </div>
           ))}
