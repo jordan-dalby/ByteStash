@@ -624,6 +624,35 @@ paths:
           description: Authentication required
         '500':
           description: Failed to delete share
+  /api/share/{id}/{fragmentId}/raw:
+    get:
+      summary: Retrieve one file of a share as plain text
+      tags:
+        - Sharing
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+        - name: fragmentId
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: Code of the file
+          content:
+            text/plain:
+              schema:
+                type: string
+        '401':
+          description: Authentication required for protected share
+        '404':
+          description: Share or fragment not found
+        '410':
+          description: Share has expired
   /api/share/snippet/{snippetId}:
     get:
       summary: Get all shares for a snippet

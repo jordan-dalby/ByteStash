@@ -7,16 +7,19 @@ export interface RawButtonProps {
   isPublicView: boolean;
   snippetId: string;
   fragmentId: string;
+  shareId?: string;
 }
 
-const RawButton: React.FC<RawButtonProps> = ({ isPublicView, snippetId, fragmentId }) => {
+const RawButton: React.FC<RawButtonProps> = ({ isPublicView, snippetId, fragmentId, shareId }) => {
   const { t: translate } = useTranslation('components/common/buttons');
   const [isOpenRaw, setIsOpenRaw] = useState(false);
 
   const handleOpenRaw = async (e: React.MouseEvent) => {
     e.stopPropagation();
     try {
-      if (isPublicView) {
+      if (shareId) {
+        window.open(`${basePath}/api/share/${shareId}/${fragmentId}/raw`, '_blank');
+      } else if (isPublicView) {
         window.open(`${basePath}/api/public/snippets/${snippetId}/${fragmentId}/raw`, '_blank');
       } else {
         window.open(`${basePath}/api/snippets/${snippetId}/${fragmentId}/raw`, '_blank');
