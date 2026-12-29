@@ -10,6 +10,7 @@ export const LOCALE_ISO_CODES: Record<Locale, string> = {
   [Locale.it]: 'it-IT',
   [Locale.id]: 'id-ID',
   [Locale.de]: 'de-DE',
+  [Locale.tr]: 'tr-TR',
 };
 export const DEFAULT_LOCALE: Locale = Locale.en;
 export const DEFAULT_LOCALE_ISO_CODE = LOCALE_ISO_CODES[Locale.en];

@@ -1,0 +1,57 @@
+{
+  "action": {
+    "addSnippet": "Kod parçacığı ekle",
+    "cancel": "İptal",
+    "changePassword": "Şifre değiştir",
+    "clear": "Temizle",
+    "clearAll": "Tümünü temizle",
+    "close": "Kapat",
+    "confirm": "Onayla",
+    "createAccount": "Hesap oluştur",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "hidePassword": "Şifreyi gizle",
+    "load": "Yükle",
+    "maximize": "Büyüt",
+    "minimize": "Küçült",
+    "restore": "Geri yükle",
+    "save": "Kaydet",
+    "saving": "Kaydediliyor...",
+    "showPassword": "Şifreyi göster",
+    "signIn": "Giriş yap"
+  },
+  "confirmPassword": "Şifreyi Onayla",
+  "loading": "Yükleniyor...",
+  "locale": {
+    "ca": "Katalanca",
+    "de": "Almanca",
+    "en": "İngilizce",
+    "es": "İspanyolca",
+    "id": "Endonezce",
+    "ja": "Japonca",
+    "ru": "Rusça",
+    "tr": "Türkçe"
+  },
+  "no": "hayır",
+  "or": "veya",
+  "pagination": {
+    "next": "Sonraki",
+    "pageOf": "Sayfa {{currentPage}} / {{totalPages}}",
+    "previous": "Önceki",
+    "total": "Toplam {{total}}",
+    "useSnippetPagination": {
+      "error": {
+        "failedSnippetsLoad": "Kod parçacıkları yüklenemedi",
+        "sessionExpired": "Oturum süresi doldu. Lütfen tekrar giriş yapın."
+      }
+    }
+  },
+  "password": "Şifre",
+  "showing": "Gösterilen",
+  "theme": {
+    "dark": "Koyu",
+    "light": "Açık",
+    "system": "Sistem"
+  },
+  "username": "Kullanıcı Adı"
+}

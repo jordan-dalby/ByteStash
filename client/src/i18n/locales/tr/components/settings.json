@@ -1,0 +1,97 @@
+{
+  "settingsModal": {
+    "block": {
+      "category": {
+        "expandCategories": {
+          "description": "Kategori gruplarını otomatik olarak genişlet",
+          "label": "Kategorileri Genişlet"
+        },
+        "showCategories": {
+          "description": "Kod parçacıkları için kategori etiketlerini göster",
+          "label": "Kategorileri Göster"
+        },
+        "title": "Kategori"
+      },
+      "dataManagement": {
+        "export": {
+          "label": "Kod Parçacıklarını Dışa Aktar"
+        },
+        "import": {
+          "errors": {
+            "failed": "\"{{title}}\" içe aktarılamadı: {{error}}",
+            "occurred_one": "{{count, number}} hata oluştu",
+            "occurred_other": "{{count, number}} hata oluştu"
+          },
+          "label": "Kod Parçacıklarını İçe Aktar",
+          "progress": "Kod parçacıkları içe aktarılıyor..."
+        },
+        "title": "Veri yönetimi"
+      },
+      "locale": {
+        "title": "Dil"
+      },
+      "search": {
+        "includeCodeInSearch": {
+          "description": "Yalnızca başlıklarda değil, kod içeriğinde de ara",
+          "label": "Aramaya Kodu Dahil Et"
+        },
+        "title": "Arama"
+      },
+      "theme": {
+        "title": "Tema"
+      },
+      "view": {
+        "compactView": {
+          "description": "Kod parçacıklarını daha yoğun bir biçimde görüntüle",
+          "label": "Kompakt Görünüm"
+        },
+        "previewLines": {
+          "description": "Kod parçacığı listesinde kod önizlemesini göster",
+          "label": "Kod Önizlemesini Göster"
+        },
+        "showCodePreview": {
+          "description": "Önizlemede gösterilecek en fazla satır sayısı (1-20)",
+          "label": "Önizleme Satır Sayısı"
+        },
+        "showLineNumbers": {
+          "description": "Kod bloklarında satır numaralarını göster",
+          "label": "Satır Numaralarını Göster"
+        },
+        "title": "Görünüm",
+        "wordWrap": {
+          "description": "Tam kod parçacığı görünümünde yatay kaydırmak yerine uzun satırları kaydır",
+          "label": "Sözcük Kaydırma"
+        }
+      }
+    },
+    "export": {
+      "error": {
+        "default": "Kod parçacıkları dışa aktarılamadı",
+        "noSnippets": "Dışa aktarılacak kod parçacığı yok"
+      },
+      "markdown": {
+        "error": {
+          "default": "Markdown dışa aktarılamadı"
+        },
+        "success": {
+          "default": "Markdown dışa aktarma başarılı"
+        },
+        "warning": {
+          "default": "Dışa aktarılacak kod parçacığı yok"
+        }
+      },
+      "success": {
+        "default": "{{total}} kod parçacığı başarıyla dışa aktarıldı"
+      }
+    },
+    "import": {
+      "error": {
+        "default": "Kod parçacıkları içe aktarılamadı"
+      },
+      "hasFailed": "{{succeeded}} kod parçacığı içe aktarıldı, {{failed}} başarısız oldu. Ayrıntılar için konsolu kontrol edin.",
+      "successOnly_one": "{{succeeded}} kod parçacığı başarıyla içe aktarıldı. Görmek için ayarları kapatın.",
+      "successOnly_other": "{{succeeded}} kod parçacığı başarıyla içe aktarıldı. Görmek için ayarları kapatın."
+    },
+    "title": "Ayarlar"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "publicSnippetContentArea": {
+    "error": {
+      "addSnippetToCollection": "Kod parçacığı koleksiyonunuza eklenemedi",
+      "failedLoadSnippets": "Herkese açık kod parçacıkları yüklenemedi"
+    },
+    "filter": {
+      "byCategories": "Kategorilere göre filtrelendi"
+    },
+    "info": {
+      "requireAuth": "Bu kod parçacığını koleksiyonunuza eklemek için lütfen giriş yapın"
+    },
+    "loadingSnippets": "Kod parçacıkları yükleniyor...",
+    "success": {
+      "addSnippetToCollection": "Kod parçacığı koleksiyonunuza eklendi"
+    }
+  }
+}

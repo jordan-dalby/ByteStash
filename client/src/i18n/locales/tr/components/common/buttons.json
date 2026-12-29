@@ -1,0 +1,71 @@
+{
+  "copyButton": {
+    "title": "Panoya kopyala"
+  },
+  "downloadArchiveButton": {
+    "error": {
+      "failedDownload": "Arşiv indirilemedi"
+    },
+    "fileLabel_one": "{{count, number}} dosya",
+    "fileLabel_other": "{{count, number}} dosya",
+    "label": "Tümünü indir",
+    "success": {
+      "downloadedAll": "Tüm kod parçaları indirildi"
+    },
+    "title": "Tüm dosyaları ZIP arşivi olarak indir"
+  },
+  "downloadButton": {
+    "error": {
+      "failedDownload": "Dosya indirilemedi"
+    },
+    "success": {
+      "downloaded": "\"{{fileName}}\" başarıyla indirildi"
+    },
+    "title": "{{fileName}} dosyasını indir",
+    "warning": {
+      "nothing": "İndirilecek bir şey yok"
+    }
+  },
+  "exportButton": {
+    "title": "Görsel olarak dışa aktar",
+    "tooltip": "Dışa aktar"
+  },
+  "exportModal": {
+    "copyClipboard": "Kopyala",
+    "downloadPng": "PNG İndir",
+    "downloadSvg": "SVG İndir",
+    "errorCopy": "Görsel kopyalanamadı",
+    "errorGenerate": "Görsel oluşturulamadı",
+    "shareLinkedIn": "LinkedIn'de paylaş",
+    "shareTwitter": "X'te paylaş",
+    "successCopy": "Görsel panoya kopyalandı!",
+    "title": "Kodu dışa aktar"
+  },
+  "fileUploadButton": {
+    "error": {
+      "unknown": "Bilinmeyen hata"
+    },
+    "info": {
+      "duplicateDetected": "Yinelenen dosya algılandı",
+      "duplicatesDetected_one": "{{count, number}} yinelenen dosya algılandı",
+      "duplicatesDetected_other": "{{count, number}} yinelenen dosya algılandı"
+    },
+    "label": "Kod dosyası yükle",
+    "loadFromUrl": {
+      "contentMaxSizeError": "İçerik boyutu {{max}} değerinden küçük olmalıdır",
+      "invalidUrl": "Lütfen geçerli bir URL girin",
+      "label": "URL'den yükle",
+      "title": "Bir URL'den kod yükle (ör. ham GitHub bağlantısı)"
+    },
+    "success": {
+      "filesUploaded_one": "{{count, number}} dosya başarıyla yüklendi",
+      "filesUploaded_other": "{{count, number}} dosya başarıyla yüklendi",
+      "fileUploaded": "\"{{fileName}}\" başarıyla yüklendi",
+      "someFilesUploaded": "{{total}} dosyadan {{successCount}} tanesi başarıyla yüklendi"
+    },
+    "title": "Otomatik parça oluşturmak için kod dosyaları yükleyin"
+  },
+  "rawButton": {
+    "title": "Ham görünümü aç"
+  }
+}

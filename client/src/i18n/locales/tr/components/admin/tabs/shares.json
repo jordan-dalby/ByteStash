@@ -1,0 +1,49 @@
+{
+  "action": {
+    "copyShareLink": "Paylaşım bağlantısını kopyala",
+    "delete": "Paylaşımı sil",
+    "viewSnippet": "Kod parçacığını görüntüle"
+  },
+  "columns": {
+    "labels": {
+      "actions": "İşlemler",
+      "auth": "Kimlik doğrulama gerekli",
+      "created": "Oluşturulma",
+      "expires": "Bitiş tarihi",
+      "id": "Paylaşım ID",
+      "owner": "Sahip",
+      "title": "Başlık"
+    }
+  },
+  "confirmationModal": {
+    "message": "Bu paylaşım bağlantısını silmek istediğinizden emin misiniz? Bağlantıya sahip olan kişiler artık kod parçacığına erişemeyecektir. Bu işlem geri alınamaz.",
+    "title": "Paylaşımı sil"
+  },
+  "entityName_one": "paylaşım",
+  "entityName_other": "paylaşım",
+  "error": {
+    "delete": {
+      "default": "Paylaşım silinemedi"
+    }
+  },
+  "filters": {
+    "authType": {
+      "all": "Tüm Kimlik Doğrulama Türleri",
+      "public": "Herkese açık",
+      "requiresAuth": "Kimlik Doğrulama Gerekli"
+    },
+    "userId": "Kullanıcı ID'sine göre filtrele"
+  },
+  "success": {
+    "copied": {
+      "default": "Paylaşım bağlantısı panoya kopyalandı"
+    },
+    "delete": {
+      "default": "Paylaşım başarıyla silindi"
+    }
+  },
+  "table": {
+    "emptyMessage": "Paylaşım bulunamadı",
+    "loadingMessage": "Paylaşımlar yükleniyor..."
+  }
+}

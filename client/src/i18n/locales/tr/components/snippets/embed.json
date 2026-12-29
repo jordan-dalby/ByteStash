@@ -1,0 +1,26 @@
+{
+  "embedCopyButton": {
+    "title": "Panoya kopyala"
+  },
+  "embedModal": {
+    "form": {
+      "embedCode": "Gömme Kodu",
+      "fragmentToShow": {
+        "all": "Tüm parçalar",
+        "label": "Gösterilecek parça (isteğe bağlı)"
+      },
+      "showDescription": "Açıklamayı göster",
+      "showFileHeaders": "Dosya başlıklarını göster",
+      "showPoweredBy": "\"Powered by ByteStash\" yazısını göster",
+      "showTitle": "Başlığı göster",
+      "theme": "Tema"
+    },
+    "subTitle": "Gömmeyi Özelleştir",
+    "title": "Kod Parçacığını Göm"
+  },
+  "embedView": {
+    "error": {
+      "default": "Kod parçacığı yüklenemedi"
+    }
+  }
+}

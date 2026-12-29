@@ -1,0 +1,15 @@
+{
+  "mermaid": {
+    "copyCode": "Mermaid kodunu kopyala",
+    "downloadPNG": "PNG olarak indir",
+    "downloadSVG": "SVG olarak indir",
+    "exitFullscreen": "Tam ekrandan çık",
+    "fullscreen": "Tam ekran",
+    "renderError": "Mermaid diyagramı oluşturulamadı:",
+    "renderErrorFallback": "Diyagram oluşturulurken hata oluştu",
+    "resetView": "Görünümü sıfırla",
+    "title": "Mermaid Diyagramı",
+    "zoomIn": "Yakınlaştır",
+    "zoomOut": "Uzaklaştır"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "action": {
+    "clear": "Aramayı temizle",
+    "newSnippet": "Yeni kod parçacığı",
+    "openSettings": "Ayarları aç",
+    "recycleBin": "Geri dönüşüm kutusu",
+    "showAll": "Tümünü göster",
+    "showFavorites": "Favorileri göster"
+  },
+  "categories": {
+    "addNew": "Yeni ekle",
+    "title": "Kategoriler"
+  },
+  "defaultPlaceholder": "Kod parçacıklarında ara... (Tüm kategorileri görmek için # yazın)",
+  "filter": {
+    "language": {
+      "all": "Tüm diller"
+    }
+  },
+  "sort": {
+    "alphaAsc": "Alfabetik A-Z",
+    "alphaDesc": "Alfabetik Z-A",
+    "newestFirst": "Önce En Yeni",
+    "oldestFirst": "Önce En Eski"
+  },
+  "view": {
+    "grid": "Izgara görünümü",
+    "list": "Liste görünümü"
+  }
+}

@@ -12,7 +12,8 @@ export default defineConfig({
     Locale.zh,
     Locale.it,
     Locale.id,
-    Locale.de
+    Locale.de,
+    Locale.tr
   ],
   extract: {
     input: 'src/**/*.{js,jsx,ts,tsx}',

@@ -1,0 +1,37 @@
+{
+  "confirmationModalDelete": {
+    "confirmLabel": {
+      "isRecycleView": {
+        "false": "Geri Dönüşüm Kutusuna Taşı",
+        "true": "Kalıcı Olarak Sil"
+      }
+    },
+    "message": {
+      "isRecycleView": {
+        "false": "\"{{title}}\" kod parçacığını Geri Dönüşüm Kutusuna taşımak istediğinizden emin misiniz?",
+        "true": "\"{{title}}\" kod parçacığını kalıcı olarak silmek istediğinizden emin misiniz? Bu işlem geri alınamaz."
+      }
+    },
+    "title": {
+      "isRecycleView": {
+        "false": "Geri Dönüşüm Kutusuna Taşı",
+        "true": "Silmeyi Onayla"
+      }
+    }
+  },
+  "confirmationModalRestore": {
+    "message": "\"{{title}}\" kod parçacığını geri yüklemek istediğinizden emin misiniz?",
+    "title": "Geri Yüklemeyi Onayla"
+  },
+  "date": {
+    "ago": "{{date}} önce",
+    "expiringSoon": "Yakında süresi dolacak",
+    "left": "{{date}} kaldı"
+  },
+  "defaultDescription": "Açıklama yok",
+  "defaultUpdateTime": "Bilinmiyor",
+  "favorite": "Favori",
+  "pinned": "Sabitlendi",
+  "public": "Herkese açık",
+  "shared": "Paylaşıldı"
+}

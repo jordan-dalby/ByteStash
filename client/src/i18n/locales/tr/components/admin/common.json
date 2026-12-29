@@ -1,0 +1,12 @@
+{
+  "adminTable": {
+    "defaultEmptyMessage": "Veri bulunamadı",
+    "defaultLoadingMessage": "Yükleniyor..."
+  },
+  "filterInput": {
+    "defaultPlaceholder": "Ara..."
+  },
+  "filterSelect": {
+    "defaultPlaceholder": "Seçin..."
+  }
+}

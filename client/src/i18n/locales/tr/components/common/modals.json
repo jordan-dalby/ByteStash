@@ -1,0 +1,7 @@
+{
+  "changelogModal": {
+    "error": {
+      "default": "Değişiklik günlüğü yüklenemedi. Lütfen daha sonra tekrar deneyin."
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "config": {
+    "caution": "Dikkat",
+    "important": "Önemli",
+    "note": "Not",
+    "tip": "İpucu",
+    "warning": "Uyarı"
+  }
+}

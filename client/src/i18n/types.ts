@@ -7,5 +7,6 @@ export enum Locale {
   zh = 'zh',
   it = 'it',
   id = 'id',
-  de = 'de'
+  de = 'de',
+  tr = 'tr'
 }

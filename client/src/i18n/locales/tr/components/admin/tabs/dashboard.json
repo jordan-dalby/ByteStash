@@ -1,0 +1,31 @@
+{
+  "card": {
+    "apiKeys": {
+      "title": "API Anahtarları"
+    },
+    "shares": {
+      "title": "Paylaşımlar"
+    },
+    "snippets": {
+      "apiKeys": {
+        "active": "Etkin"
+      },
+      "shares": {
+        "total": "Toplam"
+      },
+      "title": "Kod Parçacıkları",
+      "viewType": {
+        "private": "Özel",
+        "public": "Herkese açık"
+      }
+    },
+    "users": {
+      "authType": {
+        "internal": "Dahili",
+        "oidc": "OIDC"
+      },
+      "title": "Kullanıcılar"
+    }
+  },
+  "loadingMessage": "İstatistikler yükleniyor..."
+}

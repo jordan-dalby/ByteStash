@@ -1,0 +1,29 @@
+{
+  "defaultUpdateTime": "Bilinmiyor",
+  "fullCodeView": {
+    "dateTimeAgo": "{{dateTime}} önce",
+    "defaultDescription": "Açıklama yok"
+  },
+  "snippetModal": {
+    "confirmationModal": {
+      "confirmLabel": {
+        "isRecycleView": {
+          "false": "Geri Dönüşüm Kutusuna Taşı",
+          "true": "Kalıcı Olarak Sil"
+        }
+      },
+      "message": {
+        "isRecycleView": {
+          "false": "\"{{title}}\" kod parçacığını Geri Dönüşüm Kutusuna taşımak istediğinizden emin misiniz?",
+          "true": "\"{{title}}\" kod parçacığını kalıcı olarak silmek istediğinizden emin misiniz? Bu işlem geri alınamaz."
+        }
+      },
+      "title": {
+        "isRecycleView": {
+          "false": "Geri Dönüşüm Kutusuna Taşı",
+          "true": "Silmeyi Onayla"
+        }
+      }
+    }
+  }
+}
