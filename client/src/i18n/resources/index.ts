@@ -7,6 +7,7 @@ import { resources as zhResources } from './zh';
 import { resources as itResources } from './it';
 import { resources as idResources } from './id';
 import { resources as deResources } from './de';
+import { resources as trResources } from './tr';
 
 export const resources = {
   en: enResources,
@@ -17,5 +18,6 @@ export const resources = {
   zh: zhResources,
   it: itResources,
   id: idResources,
-  de: deResources
+  de: deResources,
+  tr: trResources
 };

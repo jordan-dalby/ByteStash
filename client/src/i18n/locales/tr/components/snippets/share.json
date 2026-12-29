@@ -1,0 +1,48 @@
+{
+  "sharedSnippetView": {
+    "browsePublicSnippets": "Herkese açık kod parçacıklarına göz at",
+    "loadingSnippet": "Kod parçacığı yükleniyor...",
+    "snippetExpired": "Bu paylaşılan kod parçacığının süresi doldu",
+    "snippetNotFound": "Kod parçacığı bulunamadı"
+  },
+  "shareMenu": {
+    "activeShareLinks": {
+      "buttons": {
+        "copy": "Bağlantıyı kopyala",
+        "delete": "Paylaşım bağlantısını sil",
+        "requiresAuth": {
+          "false": "Kod parçacığını göm",
+          "true": "Yalnızca kimlik doğrulaması gerektirmeyen kod parçacıkları gömülebilir"
+        }
+      },
+      "date": {
+        "expired": "Süresi doldu",
+        "neverExpires": "Süresiz"
+      },
+      "noLinks": "Etkin paylaşım bağlantısı yok",
+      "relativeExpiryTime": "{{date}} içinde sona erer",
+      "requiresAuth": {
+        "false": "Herkese açık erişim",
+        "true": "Korumalı - Kimlik doğrulama gerekli"
+      },
+      "title": "Etkin Paylaşım Bağlantıları"
+    },
+    "createButtonText": "Paylaşım Bağlantısı Oluştur",
+    "error": {
+      "created": "Paylaşım bağlantısı oluşturulamadı",
+      "deleted": "Paylaşım bağlantısı silinemedi",
+      "invalidDuration": "Geçersiz süre biçimi. 1h, 2d, 30m vb. kullanın.",
+      "load": "Paylaşımlar yüklenemedi",
+      "unknownExpiryTime": "Bilinmeyen bitiş süresi"
+    },
+    "expiresIn": "Geçerlilik süresi (ör. 1h, 2d, 30m)",
+    "expiresInPlaceholder": "Süresiz",
+    "requiresAuth": "Kimlik doğrulama gerektir",
+    "subTitle": "Yeni Paylaşım Bağlantısı Oluştur",
+    "success": {
+      "created": "Paylaşım bağlantısı oluşturuldu",
+      "deleted": "Paylaşım bağlantısı silindi"
+    },
+    "title": "Kod Parçacığını Paylaş"
+  }
+}

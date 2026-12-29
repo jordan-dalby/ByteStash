@@ -1,0 +1,6 @@
+{
+  "baseDropdown": {
+    "addNewLabel": "Yeni ekle",
+    "defaultPlaceholder": "Bir değer seçin veya yazın"
+  }
+}

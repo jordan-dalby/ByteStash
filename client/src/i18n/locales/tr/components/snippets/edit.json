@@ -1,0 +1,57 @@
+{
+  "editSnippetModal": {
+    "addSnippet": "Yeni kod parçacığı ekle",
+    "editSnippet": "Kod parçacığını düzenle",
+    "error": {
+      "savingFailed": "Kod parçacığı kaydedilirken bir hata oluştu. Lütfen tekrar deneyin."
+    },
+    "form": {
+      "categories": {
+        "counter": "{{categories}}/{{max}} kategori",
+        "label": "Kategoriler (en fazla {{max}})",
+        "placeholder": "Bir kategori yazıp Enter'a veya virgüle basın"
+      },
+      "codeFragments": {
+        "add": "Yeni parça ekle",
+        "label": "Kod Parçaları ({{fragments}})"
+      },
+      "description": {
+        "label": "Açıklama",
+        "placeholder": "Kod parçacığı için kısa bir açıklama yazın"
+      },
+      "isPublic": {
+        "description": "Herkese açık kod parçacıkları kimlik doğrulaması olmadan herkes tarafından görüntülenebilir",
+        "label": "Kod parçacığını herkese açık yap"
+      },
+      "title": {
+        "counter": "{{characters}}/{{max}} karakter",
+        "label": "Başlık",
+        "placeholder": "Kod parçacığının başlığını girin (en fazla {{max}} karakter)"
+      }
+    },
+    "fragmentRequired": "En az bir kod parçası gereklidir",
+    "mustHaveFileNames": "Tüm parçaların dosya adı olmalıdır",
+    "unsavedChanges": "Kaydedilmemiş değişiklikleriniz var. Kapatmak istediğinizden emin misiniz?"
+  },
+  "fragmentEditor": {
+    "action": {
+      "collapse": "Daralt",
+      "delete": "Sil",
+      "expand": "Genişlet"
+    },
+    "form": {
+      "fileName": {
+        "placeholder": "Dosya adı"
+      },
+      "language": {
+        "placeholder": "Dil seçin",
+        "sections": {
+          "other": "Diğer",
+          "used": "Kullanılan"
+        }
+      }
+    },
+    "moveDown": "Aşağı taşı",
+    "moveUp": "Yukarı taşı"
+  }
+}

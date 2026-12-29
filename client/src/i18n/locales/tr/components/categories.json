@@ -1,0 +1,12 @@
+{
+  "categoryList": {
+    "moreCount": "{{moreCount}} daha",
+    "noData": "Kategori yok",
+    "showLess": "Daha az göster"
+  },
+  "categorySuggestions": {
+    "addNewLabel": "Yeni ekle",
+    "placeholder": "Kategorileri aramak için yazın...",
+    "title": "Kategoriler"
+  }
+}

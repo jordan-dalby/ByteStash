@@ -1,0 +1,83 @@
+{
+  "action": {
+    "activate": "Kullanıcıyı etkinleştir",
+    "adminSelf": "Kendi yönetici erişiminizi değiştiremezsiniz",
+    "deactivate": "Kullanıcıyı devre dışı bırak",
+    "delete": "Kullanıcıyı sil",
+    "grantAdmin": "Yönetici yap",
+    "revokeAdmin": "Yöneticiliği kaldır"
+  },
+  "adminModal": {
+    "grant": {
+      "message": "{{username}} kullanıcısına yönetici erişimi verilsin mi? Yöneticiler, özel olanlar dahil her kullanıcının kod parçacıklarını okuyabilir ve tüm kullanıcıları yönetebilir.",
+      "title": "Yönetici yap"
+    },
+    "revoke": {
+      "message": "{{username}} kullanıcısının yönetici erişimi kaldırılsın mı?",
+      "title": "Yöneticiliği kaldır"
+    }
+  },
+  "badge": {
+    "admin": "Yönetici"
+  },
+  "columns": {
+    "labels": {
+      "actions": "İşlemler",
+      "apiKeysCount": "API anahtarları",
+      "authType": "Kimlik doğrulama türü",
+      "created": "Oluşturulma",
+      "email": "E-posta",
+      "lastLogin": "Son giriş",
+      "snippetsCount": "Kod Parçacıkları",
+      "status": "Durum",
+      "username": "Kullanıcı adı"
+    }
+  },
+  "confirmationModal": {
+    "message": "Bu kullanıcıyı silmek istediğinizden emin misiniz? Bu işlem kullanıcının tüm kod parçacıklarını, API anahtarlarını ve paylaşımlarını kalıcı olarak silecektir. Bu işlem geri alınamaz.",
+    "title": "Kullanıcıyı sil"
+  },
+  "entityName_one": "kullanıcı",
+  "entityName_other": "kullanıcı",
+  "error": {
+    "delete": {
+      "default": "Kullanıcı silinemedi"
+    },
+    "update": {
+      "default": "Kullanıcı güncellenemedi"
+    }
+  },
+  "filters": {
+    "authType": {
+      "all": "Tüm Kimlik Doğrulama Türleri",
+      "internal": "Dahili",
+      "oidc": "OIDC"
+    },
+    "search": "Kullanıcı ara...",
+    "status": {
+      "active": "Etkin",
+      "all": "Tüm Durumlar",
+      "inactive": "Devre dışı"
+    }
+  },
+  "status": {
+    "active": "Etkin",
+    "inactive": "Devre dışı"
+  },
+  "success": {
+    "admin": {
+      "granted": "Yönetici erişimi verildi",
+      "revoked": "Yönetici erişimi kaldırıldı"
+    },
+    "delete": {
+      "default": "Kullanıcı başarıyla silindi"
+    },
+    "update": {
+      "default": "Kullanıcı durumu güncellendi"
+    }
+  },
+  "table": {
+    "emptyMessage": "Kullanıcı bulunamadı",
+    "loadingMessage": "Kullanıcılar yükleniyor..."
+  }
+}

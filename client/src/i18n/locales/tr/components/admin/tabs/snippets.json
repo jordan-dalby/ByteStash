@@ -1,0 +1,57 @@
+{
+  "action": {
+    "delete": "Kod parçacığını sil",
+    "makePrivate": "Özel yap",
+    "makePublic": "Herkese açık yap",
+    "scanForOffensiveContent": "Uygunsuz İçerik Tara",
+    "showAllSnippets": "Tüm Kod Parçacıklarını Göster",
+    "viewSnippet": "Kod parçacığını görüntüle"
+  },
+  "columns": {
+    "labels": {
+      "actions": "İşlemler",
+      "fragments": "Parçalar",
+      "owner": "Sahip",
+      "title": "Başlık",
+      "updated": "Güncellendi",
+      "visibility": "Görünürlük"
+    }
+  },
+  "confirmationModal": {
+    "message": "Bu kod parçacığını kalıcı olarak silmek istediğinizden emin misiniz? Bu işlem geri alınamaz.",
+    "title": "Kod parçacığını sil"
+  },
+  "containsOffensiveWords": "Uygunsuz sözcükler içeriyor: {{words}}",
+  "entityName_one": "kod parçacığı",
+  "entityName_other": "kod parçacığı",
+  "error": {
+    "delete": {
+      "default": "Kod parçacığı silinemedi"
+    },
+    "update": {
+      "default": "Kod parçacığı görünürlüğü güncellenemedi"
+    }
+  },
+  "filters": {
+    "search": "Kod parçacıklarında ara...",
+    "userId": "Kullanıcı ID",
+    "visibility": {
+      "all": "Tüm görünürlükler",
+      "private": "Özel",
+      "public": "Herkese açık"
+    }
+  },
+  "offensiveContentMessage": "Uygunsuz içerik barındıran {{total}} {{entityName}} bulundu",
+  "success": {
+    "delete": {
+      "default": "Kod parçacığı başarıyla silindi"
+    },
+    "update": {
+      "default": "Kod parçacığı görünürlüğü güncellendi"
+    }
+  },
+  "table": {
+    "emptyMessage": "Kod parçacığı bulunamadı",
+    "loadingMessage": "Kod parçacıkları yükleniyor..."
+  }
+}

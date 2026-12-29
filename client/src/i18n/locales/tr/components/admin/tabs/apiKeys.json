@@ -1,0 +1,33 @@
+{
+  "apiKeyDeletedSuccessfully": "API anahtarı başarıyla silindi",
+  "columns": {
+    "labels": {
+      "actions": "İşlemler",
+      "created": "Oluşturulma",
+      "lastUsed": "Son kullanım",
+      "name": "Ad",
+      "owner": "Sahip",
+      "status": "Durum"
+    }
+  },
+  "confirmationModal": {
+    "message": "Bu API anahtarını silmek istediğinizden emin misiniz? Anahtar sahibi artık bu anahtarla API'ye erişemeyecektir. Bu işlem geri alınamaz.",
+    "title": "API Anahtarını Sil"
+  },
+  "entityName_one": "API anahtarı",
+  "entityName_other": "API anahtarı",
+  "error": {
+    "default": "API anahtarı silinemedi"
+  },
+  "filters": {
+    "userId": "Kullanıcı ID'sine göre filtrele"
+  },
+  "status": {
+    "active": "Etkin",
+    "inactive": "Devre dışı"
+  },
+  "table": {
+    "emptyMessage": "API anahtarı bulunamadı",
+    "loadingMessage": "API anahtarları yükleniyor..."
+  }
+}

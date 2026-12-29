@@ -1,0 +1,56 @@
+{
+  "authAwareSnippetView": {
+    "error": {
+      "snippetLoad": "Kod parçacığı yüklenemedi",
+      "snippetRequireAuth": "Bu kod parçacığını görüntülemek için kimlik doğrulama gereklidir"
+    }
+  },
+  "baseSnippetStorage": {
+    "error": {
+      "sessionExpired": "Oturum süresi doldu. Lütfen tekrar giriş yapın.",
+      "snippetCreated": "Kod parçacığı oluşturulamadı",
+      "snippetUpdated": "Kod parçacığı güncellenemedi"
+    },
+    "success": {
+      "displayAll": "Tüm kod parçacıkları gösteriliyor",
+      "displayFavorites": "Favori kod parçacıkları gösteriliyor",
+      "snippetCreated": "Yeni kod parçacığı başarıyla oluşturuldu",
+      "snippetUpdated": "Kod parçacığı başarıyla güncellendi"
+    }
+  },
+  "browsePublicSnippets": "Herkese açık kod parçacıklarına göz at",
+  "filter": {
+    "filteredByCategories": "Kategorilere göre filtrelendi"
+  },
+  "loadingSnippets": "Kod parçacıkları yükleniyor...",
+  "signIn": "Giriş yap",
+  "sippetNotFound": "Kod parçacığı bulunamadı",
+  "snippetContentArea": {
+    "error": {
+      "duplicateSnippet": "Kod parçacığı çoğaltılamadı",
+      "loadSnippets": "Kod parçacıkları yüklenemedi",
+      "moveSnippetToRecycleBin": "Kod parçacığı geri dönüşüm kutusuna taşınamadı. Lütfen tekrar deneyin.",
+      "sessionExpired": "Oturum süresi doldu. Lütfen tekrar giriş yapın.",
+      "updateFavoriteStatusAdded": "Favori durumu güncellenemedi. Lütfen tekrar deneyin.",
+      "updateFavoriteStatusDeleted": "Favori durumu güncellenemedi. Lütfen tekrar deneyin.",
+      "updatePinStatusAdded": "Sabitleme durumu güncellenemedi. Lütfen tekrar deneyin.",
+      "updatePinStatusDeleted": "Sabitleme durumu güncellenemedi. Lütfen tekrar deneyin."
+    },
+    "success": {
+      "duplicateSnippet": "Kod parçacığı başarıyla çoğaltıldı",
+      "moveSnippetToRecycleBin": "Kod parçacığı başarıyla geri dönüşüm kutusuna taşındı",
+      "updateFavoriteStatusAdded": "Kod parçacığı başarıyla favorilere eklendi",
+      "updateFavoriteStatusDeleted": "Kod parçacığı başarıyla favorilerden çıkarıldı",
+      "updatePinStatusAdded": "Kod parçacığı başarıyla sabitlendi",
+      "updatePinStatusDeleted": "Kod parçacığının sabitlemesi başarıyla kaldırıldı"
+    }
+  },
+  "storageHeader": {
+    "private": "Özel kod parçacıklarınızı görüntülüyorsunuz. Bu kod parçacıklarını yalnızca siz görebilir ve düzenleyebilirsiniz.",
+    "public": "Herkese açık olarak paylaşılan kod parçacıklarını görüntülüyorsunuz. Bu kod parçacıkları salt okunurdur ve herkes tarafından görülebilir."
+  },
+  "viewSwitch": {
+    "private": "Özel",
+    "public": "Herkese açık"
+  }
+}

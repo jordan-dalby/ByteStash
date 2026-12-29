@@ -1,0 +1,37 @@
+{
+  "recycleSnippetContentArea": {
+    "error": {
+      "deleteSnippet": "Kod parçacığı silinemedi",
+      "loadSnippets": "Kod parçacıkları yüklenemedi",
+      "restoreSnippet": "Kod parçacığı geri yüklenemedi",
+      "sessionExpired": "Oturum süresi doldu. Lütfen tekrar giriş yapın."
+    },
+    "filter": {
+      "byCategories": "Kategorilere göre filtrelendi"
+    },
+    "loadingSnippets": "Kod parçacıkları yükleniyor...",
+    "success": {
+      "deleteSnippet": "Kod parçacığı başarıyla silindi",
+      "restoreSnippet": "Kod parçacığı başarıyla geri yüklendi"
+    }
+  },
+  "recycleSnippetStorage": {
+    "backToSnippets": "Kod Parçacıklarına Dön",
+    "confirmationModal": {
+      "message": "Geri dönüşüm kutusundaki tüm kod parçacıklarını kalıcı olarak temizlemek istediğinizden emin misiniz? Bu işlem geri alınamaz.",
+      "title": "Silmeyi Onayla"
+    },
+    "description": "Geri dönüşüm kutusundaki kod parçacıkları 30 gün sonra kalıcı olarak silinir",
+    "error": {
+      "clear": "Geri dönüşüm kutusu temizlenemedi. Lütfen tekrar deneyin.",
+      "sessionExpired": "Oturum süresi doldu. Lütfen tekrar giriş yapın."
+    },
+    "info": {
+      "noSnippets": "Geri dönüşüm kutusunda temizlenecek kod parçacığı yok"
+    },
+    "recycleBin": "Geri Dönüşüm Kutusu",
+    "success": {
+      "clear": "Geri dönüşüm kutusundaki tüm kod parçacıkları temizlendi"
+    }
+  }
+}

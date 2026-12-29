@@ -1,0 +1,8 @@
+{
+  "snippetViewModal": {
+    "error": {
+      "failedLoad": "Kod parçacığı yüklenemedi"
+    },
+    "title": "Kod parçacığı yükleniyor..."
+  }
+}
